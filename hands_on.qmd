@@ -104,17 +104,17 @@ If for some reason one of the previous steps fails, you still have the possibili
 
 You can import the notebooks from the `ipynb` file on your computer by using Colab's *Import notebook* feature, or you can open them directly by clicking these links:
 
-- [01_tensors.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/01_tensors.ipynb)
-- [02_learning_rate.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/02_learning_rate.ipynb)
-- [03_data_normalization.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/03_data_normalization.ipynb)
-- [04_optimizers.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/04_optimizers.ipynb)
-- [05_nn_regression.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/05_nn_regression.ipynb)
-- [06_activation_functions.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/06_activation_functions.ipynb)
-- [07_overfitting.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/07_overfitting.ipynb)
-- [08_batch_dataset_dataloader.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/08_batch_dataset_dataloader.ipynb)
-- [09_metrics.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/09_metrics.ipynb)
-- [10_sign_mnist_example.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/10_sign_mnist_example.ipynb)
-- [11_malaria_cells_example.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/11_malaria_cells_example.ipynb)
+- [01_tensors.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/01_tensors.ipynb)
+- [02_learning_rate.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/02_learning_rate.ipynb)
+- [03_data_normalization.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/03_data_normalization.ipynb)
+- [04_optimizers.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/04_optimizers.ipynb)
+- [05_nn_regression.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/05_nn_regression.ipynb)
+- [06_activation_functions.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/06_activation_functions.ipynb)
+- [07_overfitting.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/07_overfitting.ipynb)
+- [08_batch_dataset_dataloader.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/08_batch_dataset_dataloader.ipynb)
+- [09_metrics.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/09_metrics.ipynb)
+- [10_sign_mnist_example.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/10_sign_mnist_example.ipynb)
+- [11_malaria_cells_example.ipynb](https://colab.research.google.com/github/juba/ai4biomed_2026/blob/main/hands_on/11_malaria_cells_example.ipynb)
 
 ## Full notebooks
 
