@@ -1,2 +1,6 @@
 *.html
 *.zip
+__pycache__
+administratif
+.ipynb_checkpoints
+sync_*.sh
